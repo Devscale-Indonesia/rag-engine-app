@@ -1,0 +1,7 @@
+projects:
+  rag-backend: "apps/rag-backend"
+  rag-frontend: "apps/rag-frontend"
+
+vcs:
+  defaultBranch: "master"
+  provider: "github"

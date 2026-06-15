@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+storage/uploads/*
+storage/ocr/*
+storage/chroma/*
+storage/rag.db
+storage/rag.db-journal
+!storage/uploads/.gitkeep
+!storage/ocr/.gitkeep
+!storage/chroma/.gitkeep

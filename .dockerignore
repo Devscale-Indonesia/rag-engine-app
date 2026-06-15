@@ -1,0 +1,8 @@
+node_modules/
+.moon/cache/
+.venv/
+__pycache__/
+dist/
+.wrangler/
+.git/
+*.pyc

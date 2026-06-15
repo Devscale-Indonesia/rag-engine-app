@@ -1,0 +1,10 @@
+language: typescript
+id: rag-frontend
+
+tasks:
+  dev:
+    command: pnpm dev
+  build:
+    command: pnpm build
+  test:
+    command: pnpm test

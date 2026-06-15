@@ -1,0 +1,9 @@
+:5400 {
+    handle /api/* {
+        reverse_proxy rag-backend:8010
+    }
+
+    handle {
+        reverse_proxy rag-frontend:3000
+    }
+}

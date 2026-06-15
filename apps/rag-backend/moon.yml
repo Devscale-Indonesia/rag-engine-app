@@ -1,0 +1,14 @@
+language: python
+id: rag-backend
+
+tasks:
+  dev:
+    command: uv run uvicorn app.main:app --reload --port 8010
+  worker:
+    command: uv run celery -A app.worker.celery_app worker --loglevel=info
+  migrate:
+    command: uv run alembic upgrade head
+  migration:
+    command: uv run alembic revision --autogenerate -m
+  test:
+    command: uv run pytest
